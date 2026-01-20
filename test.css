@@ -1,0 +1,133 @@
+/* 全体 */
+body {
+  margin: 0;
+  font-family: "MS PGothic", "Hiragino Kaku Gothic Pro", sans-serif;
+  background: #cfd8dc; /* クールなグレー */
+}
+
+/* コンテナ */
+.wrapper {
+  width: 900px;
+  margin: 0 auto;
+  background: #eceff1;
+}
+
+.header {
+  background: #90caf9;
+  text-align: center;
+  padding: 15px 0;
+  font-weight: bold;
+  font-size: 20px;
+  color: #0d47a1;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+/* メイン */
+.main {
+  display: flex;
+}
+
+/* サイドメニュー */
+.sidebar {
+  width: 200px;
+  background: #b3e5fc; /* 水色 */
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 10px;
+}
+
+.sidebar a {
+  color: #01579b;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+/* フォームエリア */
+.content {
+  flex: 1;
+  background: #e3f2fd; /* 淡い青 */
+  padding: 20px;
+}
+
+/* フォーム枠 */
+.form-box {
+  border: 2px solid #90a4ae;
+  background: #f5faff;
+  padding: 15px;
+}
+
+/* テーブル */
+.form-box table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.form-box th,
+.form-box td {
+  border: 1px solid #90a4ae;
+  padding: 8px;
+  font-size: 14px;
+}
+
+/* 見出しセル */
+.form-box th {
+  width: 150px;
+  background: #bbdefb;
+  color: #0d47a1;
+  text-align: left;
+}
+
+/* 入力欄 */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 95%;
+  padding: 4px;
+  font-size: 14px;
+  border: 1px solid #90a4ae;
+  background: #ffffff;
+}
+
+/* ラジオボタン */
+.radio-group label {
+  margin-right: 15px;
+  color: #0d47a1;
+}
+
+/* テキストエリア */
+textarea {
+  height: 80px;
+  resize: vertical;
+}
+
+/* 送信ボタン */
+.submit-area {
+  text-align: right;
+  margin-top: 10px;
+}
+
+input[type="submit"] {
+  padding: 4px 12px;
+  font-size: 12px;
+  background: #64b5f6;
+  color: #ffffff;
+  border: 1px solid #1e88e5;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background: #42a5f5;
+}

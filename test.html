@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>世界一甘いお店 - お問い合わせ</title>
+    <link rel="stylesheet" href="test.css">
+
+    <style>
+        body {
+            font-family: "sans-serif";
+        }
+        nav ul {
+            list-style-type: disc;
+            color: blue;
+            padding-left: 20px;
+        }
+        nav a {
+            color: blue;
+            text-decoration: underline;
+        }
+        table {
+            border-collapse: collapse;
+            border: 2px solid #333;
+            width: 500px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 5px;
+            text-align: left;
+        }
+        th {
+            background-color: #fff;
+            width: 30%;
+            text-align: center;
+        }
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 95%;
+            box-sizing: border-box;
+        }
+        textarea {
+            height: 80px;
+        }
+        .submit-btn {
+            margin-top: 10px;
+            padding: 2px 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div class="header">
+            <h1>世界一甘いお店</h1>
+        </div>
+    
+        <div class="main">
+    
+
+        <!-- 左メニュー -->
+        <nav class="sidebar">
+            <ul>
+                <li><a href="#">トップ</a></li>
+                <li><a href="#">新着情報</a></li>
+                <li><a href="https://www.letao.jp/category/90/F011.html">おすすめのスイーツ</a></li>
+                <li><a href="#">お問い合わせ</a></li>
+            </ul>
+        </nav>
+
+        <!-- 右フォーム -->
+        <div class="content">
+            <form action="#" method="post">
+                <table>
+                    <tr>
+                        <th>お名前</th>
+                        <td><input type="text" name="name"></td>
+                    </tr>
+                    <tr>
+                        <th>お近くのお店</th>
+                        <td>
+                            <select name="shop">
+                                <option value="hokkaido_tohoku">北海道・東北</option>
+                                <option value="kanto">関東</option>
+                                <option value="chubu">中部</option>
+                                <option value="kansai">関西</option>
+                                <option value="chugoku_shikoku">中国・四国</option>
+                                <option value="kyushu_okinawa">九州・沖縄</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>電話</th>
+                        <td><input type="text" name="tel_label"></td>
+                    </tr>
+                    <tr>
+                        <th>電話番号</th>
+                        <td><input type="text" name="tel_number"></td>
+                    </tr>
+                    <tr>
+                        <th>メールアドレス</th>
+                        <td><input type="email" name="email"></td>
+                    </tr>
+                    <tr>
+                        <th>お問い合わせ種別</th>
+                        <td>
+                            <label><input type="radio" name="type" value="product"> 商品について</label>
+                            <label><input type="radio" name="type" value="staff"> 従業員について</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>お問い合わせ内容</th>
+                        <td>
+                            <textarea name="message" placeholder="詳細を入力してください"></textarea>
+                        </td>
+                    </tr>
+                </table>
+
+                <div class="submit-area">
+                    <input type="submit" value="送信" class="submit-btn">
+                </div>
+            </form>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
